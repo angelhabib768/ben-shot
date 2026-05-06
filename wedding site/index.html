@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Bell Shot Photography</title>
+
+<!-- LUXURY ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ===== COLORS ===== */
+:root {
+  --bg: #f4f1ec;
+  --card: #ffffff;
+  --gold: #c2a57b;
+  --dark: #1c1c1c;
+  --text: #2a2a2a;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 85vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url("https://images.unsplash.com/photo-1529634896951-3f5c1b5d03b5") center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.logo {
+  font-size: 42px;
+  color: var(--gold);
+}
+
+.brand {
+  font-size: 28px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+/* ===== SECTION ===== */
+.section {
+  padding: 50px 20px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+/* ===== TITLE ===== */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: var(--dark);
+}
+
+/* ===== GALLERY ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #eee;
+}
+
+/* ===== CONTACT ===== */
+.contact a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  text-decoration: none;
+  color: var(--text);
+  border-bottom: 1px solid #eee;
+}
+
+.contact i {
+  color: var(--gold);
+}
+
+/* ===== FORM ===== */
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: var(--gold);
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* ===== FAQ ===== */
+.faq-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.answer {
+  display: none;
+  color: #555;
+  font-size: 14px;
+}
+
+/* ===== ANIMATION ===== */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== DESKTOP ===== */
+@media (min-width: 768px) {
+  .section {
+    max-width: 700px;
+    margin: auto;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .brand {
+    font-size: 40px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="logo"><i class="fa-solid fa-camera-retro"></i></div>
+  <div class="brand">THE BEN SHOT PHOTOGRAPHY</div>
+</div>
+
+<div class="section">
+
+<!-- ABOUT -->
+<div class="card fade">
+<div class="title">About Us</div>
+<p>
+We are a husband and wife photography team capturing meaningful moments since 2021, focusing on natural light, candid storytelling, and emotional connection while creating a relaxed environment where real personalities can shine, combining our perspectives to document both big moments and small details, delivering timeless and elegant galleries that reflect your story in an authentic and artistic way.
+</p>
+</div>
+
+<!-- WEDDING -->
+<div class="card fade">
+<div class="title">Wedding & Engagement</div>
+<p>
+Our wedding and engagement photography focuses on storytelling and real emotion, capturing genuine moments naturally as they unfold, using soft lighting and elegant composition while guiding you gently so nothing feels forced, documenting every meaningful detail to create a complete and timeless story of your day.
+</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+<img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf">
+<img src="https://images.unsplash.com/photo-1529636798458-92182e662485">
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486">
+<img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+<img src="https://images.unsplash.com/photo-1529634896951-3f5c1b5d03b5">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b">
+<img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91">
+</div>
+</div>
+
+<!-- ELOPEMENT -->
+<div class="card fade">
+<div class="title">Elopement</div>
+<p>
+Elopement sessions are intimate and emotional, focusing on your connection and natural surroundings while capturing honest moments and cinematic storytelling through soft tones and real interactions.
+</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1495567720989-cebdbdd97913">
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7">
+<img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb">
+<img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+<img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf">
+<img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91">
+<img src="https://images.unsplash.com/photo-1529634896951-3f5c1b5d03b5">
+<img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+</div>
+</div>
+
+<!-- HEADSHOT -->
+<div class="card fade">
+<div class="title">Headshots</div>
+<p>
+Headshot sessions focus on clean, confident portraits with natural expressions and professional lighting to create a polished and modern look that reflects your personality.
+</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1">
+<img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+<img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d">
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+<img src="https://images.unsplash.com/photo-1524503033411-c9566986fc8f">
+<img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce">
+<img src="https://images.unsplash.com/photo-1520813792240-56fc4a3765a7">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e">
+<img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+<img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d">
+</div>
+</div>
+
+<!-- GRADUATION -->
+<div class="card fade">
+<div class="title">Graduation</div>
+<p>
+Graduation sessions celebrate achievement with joyful and confident portraits, capturing personality and success through natural movement and authentic expressions.
+</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+</div>
+</div>
+
+<!-- BOOKING -->
+<div class="card fade">
+<div class="title">Book a Session</div>
+
+<form action="https://formspree.io/f/xwvokvzr" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<input type="tel" name="phone" placeholder="Phone Number">
+
+<select name="service">
+<option>Wedding</option>
+<option>Engagement</option>
+<option>Elopement</option>
+<option>Headshot</option>
+<option>Graduation</option>
+</select>
+
+<textarea name="message" rows="4" placeholder="Hi, my name is ____. I am looking for photography for ____ on (date) at (location)."></textarea>
+
+<button type="submit">Send Inquiry</button>
+</form>
+</div>
+
+<!-- CONTACT -->
+<div class="card contact fade">
+<div class="title">Contact</div>
+<a href="#"><i class="fa-solid fa-phone"></i> 7634061650</a>
+<a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+<a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+</div>
+
+<!-- FAQ -->
+<div class="card fade">
+<div class="title">FAQ</div>
+
+<div class="faq-item"><div onclick="toggle(this)">How do we book?</div><div class="answer">Contact us via form, phone, or social media.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">Delivery time?</div><div class="answer">1–4 weeks depending on session.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">How many photos?</div><div class="answer">40–200+ depending on session.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">Do you pose us?</div><div class="answer">Yes, naturally and comfortably.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">Do you travel?</div><div class="answer">Yes, depending on location.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">What to wear?</div><div class="answer">Neutral, soft tones recommended.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">Deposit required?</div><div class="answer">Yes, to secure your date.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">Location choice?</div><div class="answer">Yes or we can suggest.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">Bad weather?</div><div class="answer">We reschedule if needed.</div></div>
+<div class="faq-item"><div onclick="toggle(this)">How delivered?</div><div class="answer">Online gallery download.</div></div>
+
+</div>
+
+</div>
+
+<script>
+function toggle(el){
+  let a = el.nextElementSibling;
+  a.style.display = a.style.display === "block" ? "none" : "block";
+}
+
+const fades = document.querySelectorAll(".fade");
+window.addEventListener("scroll", () => {
+  fades.forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight - 50) {
+      el.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
